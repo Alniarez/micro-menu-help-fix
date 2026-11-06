@@ -1,0 +1,20 @@
+package-as: MicroMenuHelpFix
+
+# the addon lives in a subfolder of the repo
+move-folders:
+  MicroMenuHelpFix/MicroMenuHelpFix: MicroMenuHelpFix
+
+# repo files that aren't part of the addon
+ignore:
+  - README.md
+  - CHANGELOG.md
+  - WHATS_NEW.md
+  - pkgmeta.yaml
+  - publish.fish
+  - license
+  - fix.jpg
+  - fix.xcf
+
+manual-changelog:
+  filename: WHATS_NEW.md
+  markup-type: markdown

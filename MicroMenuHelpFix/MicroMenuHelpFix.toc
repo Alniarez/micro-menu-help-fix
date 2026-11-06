@@ -3,6 +3,7 @@
 ## Notes: Micro menu help tips ("You have unspent Talent points.") show below the menu when it is at the top of the screen.
 ## Version: 1.0.0
 ## Author: Alniarez
+## X-Curse-Project-ID: 1726686
 ## OptionalDeps: AlniDev
 ## IconTexture: Interface\Icons\inv_misc_gear_01
 ## Category: User Interface
